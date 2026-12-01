@@ -3256,7 +3256,8 @@
     "arxiv": "https://arxiv.org/abs/2605.16813",
     "project": "https://graphic-kiliani.github.io/QuadLink-homepage/",
     "figure": "First quad-dominant mesh generator that links points into structured faces via a hybrid model",
-    "abstract": "QuadLink is a framework for generating quad-dominant meshes from point clouds, addressing the limitations of existing methods that produce only triangular or isotropic meshes. It employs a centroid-conditioned vertex linking model to create sparse and anisotropic meshes with coherent edge flow, supporting hybrid polygonal topology. The method shows improved geometric fidelity and topological quali"
+    "abstract": "QuadLink is a framework for generating quad-dominant meshes from point clouds, addressing the limitations of existing methods that produce only triangular or isotropic meshes. It employs a centroid-conditioned vertex linking model to create sparse and anisotropic meshes with coherent edge flow, supporting hybrid polygonal topology. The method shows improved geometric fidelity and topological quali",
+    "figureUrl": "https://graphic-kiliani.github.io/QuadLink-homepage/static/images/method-anchor.webp"
   },
   {
     "id": "eva01",
@@ -8604,7 +8605,8 @@
     "arxiv": "https://arxiv.org/abs/2511.14870",
     "project": "https://zhangfuyang.github.io/brdf/",
     "figure": "First method to represent CAD B-Rep models using volumetric distance functions via a multi-branch latent diffusion model.",
-    "abstract": "This paper introduces B-Rep Distance Functions (BR-DF), a new geometric representation for CAD models using signed distance functions. It encodes B-Rep geometry and topology, enabling a reliable conversion to watertight CAD models. The proposed method employs a multi-branch latent diffusion model to generate SDF and per-face UDFs, achieving high performance and a 100% success rate in generating fa"
+    "abstract": "This paper introduces B-Rep Distance Functions (BR-DF), a new geometric representation for CAD models using signed distance functions. It encodes B-Rep geometry and topology, enabling a reliable conversion to watertight CAD models. The proposed method employs a multi-branch latent diffusion model to generate SDF and per-face UDFs, achieving high performance and a 100% success rate in generating fa",
+    "figureUrl": "https://dreamfusion3d.github.io/assets/images/dreamfusion_samples.png"
   },
   {
     "id": "compact-latent-sdf",
@@ -12747,7 +12749,8 @@
     "project": "https://research.zenseact.com/publications/R3D2/",
     "figure": "First diffusion model for realistic 3D asset insertion in autonomous driving simulation.",
     "abstract": "R3D2 is a lightweight diffusion model that enables realistic insertion of complete 3D assets into existing driving scenes, addressing limitations of traditional simulation methods. It generates plausible rendering effects in real time and enhances the realism of inserted assets, facilitating scalable validation of autonomous driving systems. The model is trained on a novel dataset and supports tex",
-    "codeUrl": "https://github.com/bertaveira/R3D2"
+    "codeUrl": "https://github.com/bertaveira/R3D2",
+    "figureUrl": "https://research.zenseact.com/publications/R3D2/driftin.gif"
   },
   {
     "id": "nova3d",
@@ -14549,7 +14552,8 @@
     "arxiv": "https://arxiv.org/abs/2503.22677",
     "project": "https://ruiningli.com/dso",
     "figure": "First framework that aligns 3D generators with simulation feedback for stable object generation via DPO/DRO",
-    "abstract": "The DSO framework enhances 3D object generation by incorporating feedback from a physics simulator to ensure stability. It fine-tunes a feed-forward generator using stability scores, allowing for faster and more reliable production of self-supporting 3D objects without needing ground-truth data. This approach improves the likelihood of generating stable geometries compared to traditional optimizat"
+    "abstract": "The DSO framework enhances 3D object generation by incorporating feedback from a physics simulator to ensure stability. It fine-tunes a feed-forward generator using stability scores, allowing for faster and more reliable production of self-supporting 3D objects without needing ground-truth data. This approach improves the likelihood of generating stable geometries compared to traditional optimizat",
+    "figureUrl": "https://ruiningli.com/dso-project-page/resources/method.png"
   },
   {
     "id": "hi3dgen",
