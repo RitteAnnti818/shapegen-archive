@@ -948,7 +948,7 @@
     ],
     "year": 2026,
     "month": 7,
-    "venue": "arXiv",
+    "venue": "NeurIPS",
     "venueYear": 2026,
     "tags": [
       "Implicit",
@@ -963,7 +963,8 @@
     "project": "https://lisaweijler.github.io/geometry-grounded-rfm/",
     "figure": "First flow matching method in latent space of geometric foundation models for 3D generation.",
     "abstract": "This paper introduces a Riemannian Flow Matching framework that operates in the latent space of geometric foundation models, enabling the generation of coherent 3D scenes from sparse inputs. The method respects the latent geometry and outperforms existing scene generation baselines on multiple datasets, establishing a new paradigm for 3D generation.",
-    "figureUrl": "https://lisaweijler.github.io/geometry-grounded-rfm/static/images/overview.png"
+    "figureUrl": "https://lisaweijler.github.io/geometry-grounded-rfm/static/images/overview.png",
+    "codeUrl": "https://github.com/lisaweijler/latent-rfm"
   },
   {
     "id": "text2villa",
@@ -3252,12 +3253,13 @@
       "Hybrid"
     ],
     "citations": 0,
-    "code": false,
+    "code": true,
     "arxiv": "https://arxiv.org/abs/2605.16813",
     "project": "https://graphic-kiliani.github.io/QuadLink-homepage/",
     "figure": "First quad-dominant mesh generator that links points into structured faces via a hybrid model",
     "abstract": "QuadLink is a framework for generating quad-dominant meshes from point clouds, addressing the limitations of existing methods that produce only triangular or isotropic meshes. It employs a centroid-conditioned vertex linking model to create sparse and anisotropic meshes with coherent edge flow, supporting hybrid polygonal topology. The method shows improved geometric fidelity and topological quali",
-    "figureUrl": "https://graphic-kiliani.github.io/QuadLink-homepage/static/images/method-anchor.webp"
+    "figureUrl": "https://graphic-kiliani.github.io/QuadLink-homepage/static/images/method-anchor.webp",
+    "codeUrl": "https://github.com/Graphic-Kiliani/QuadLink"
   },
   {
     "id": "eva01",
@@ -8601,12 +8603,13 @@
       "Mesh"
     ],
     "citations": 0,
-    "code": false,
+    "code": true,
     "arxiv": "https://arxiv.org/abs/2511.14870",
     "project": "https://zhangfuyang.github.io/brdf/",
     "figure": "First method to represent CAD B-Rep models using volumetric distance functions via a multi-branch latent diffusion model.",
     "abstract": "This paper introduces B-Rep Distance Functions (BR-DF), a new geometric representation for CAD models using signed distance functions. It encodes B-Rep geometry and topology, enabling a reliable conversion to watertight CAD models. The proposed method employs a multi-branch latent diffusion model to generate SDF and per-face UDFs, achieving high performance and a 100% success rate in generating fa",
-    "figureUrl": "https://dreamfusion3d.github.io/assets/images/dreamfusion_samples.png"
+    "figureUrl": "https://dreamfusion3d.github.io/assets/images/dreamfusion_samples.png",
+    "codeUrl": "https://github.com/zhangfuyang/BR-DF"
   },
   {
     "id": "compact-latent-sdf",
@@ -14548,12 +14551,13 @@
       "Scene"
     ],
     "citations": 0,
-    "code": false,
+    "code": true,
     "arxiv": "https://arxiv.org/abs/2503.22677",
     "project": "https://ruiningli.com/dso",
     "figure": "First framework that aligns 3D generators with simulation feedback for stable object generation via DPO/DRO",
     "abstract": "The DSO framework enhances 3D object generation by incorporating feedback from a physics simulator to ensure stability. It fine-tunes a feed-forward generator using stability scores, allowing for faster and more reliable production of self-supporting 3D objects without needing ground-truth data. This approach improves the likelihood of generating stable geometries compared to traditional optimizat",
-    "figureUrl": "https://ruiningli.com/dso-project-page/resources/method.png"
+    "figureUrl": "https://ruiningli.com/dso-project-page/resources/method.png",
+    "codeUrl": "https://github.com/RuiningLi/dso"
   },
   {
     "id": "hi3dgen",
