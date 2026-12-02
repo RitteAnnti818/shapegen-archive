@@ -300,7 +300,7 @@
     ],
     "year": 2026,
     "month": 7,
-    "venue": "arXiv",
+    "venue": "ECCV",
     "venueYear": 2026,
     "tags": [
       "PointCloud",
@@ -743,7 +743,7 @@
     ],
     "year": 2026,
     "month": 7,
-    "venue": "arXiv",
+    "venue": "ECCV",
     "venueYear": 2026,
     "tags": [
       "Implicit",
@@ -919,7 +919,7 @@
     ],
     "year": 2026,
     "month": 7,
-    "venue": "arXiv",
+    "venue": "ECCV",
     "venueYear": 2026,
     "tags": [
       "PointCloud",
@@ -1209,7 +1209,7 @@
     ],
     "year": 2026,
     "month": 7,
-    "venue": "arXiv",
+    "venue": "ECCV",
     "venueYear": 2026,
     "tags": [
       "VAE",
@@ -1448,7 +1448,7 @@
     ],
     "year": 2026,
     "month": 6,
-    "venue": "arXiv",
+    "venue": "ECCV",
     "venueYear": 2026,
     "tags": [
       "Implicit",
@@ -2661,7 +2661,7 @@
     ],
     "year": 2026,
     "month": 6,
-    "venue": "arXiv",
+    "venue": "SIGGRAPH Asia",
     "venueYear": 2026,
     "tags": [
       "Mesh",
@@ -3125,7 +3125,7 @@
     ],
     "year": 2026,
     "month": 5,
-    "venue": "arXiv",
+    "venue": "ECCV",
     "venueYear": 2026,
     "tags": [
       "PointCloud",
@@ -5283,7 +5283,7 @@
     ],
     "year": 2026,
     "month": 3,
-    "venue": "arXiv",
+    "venue": "ECCV",
     "venueYear": 2026,
     "tags": [
       "SDF",
@@ -6121,7 +6121,7 @@
     ],
     "year": 2026,
     "month": 2,
-    "venue": "arXiv",
+    "venue": "SIGGRAPH Asia",
     "venueYear": 2026,
     "tags": [
       "Implicit",
@@ -6899,7 +6899,7 @@
     ],
     "year": 2026,
     "month": 1,
-    "venue": "arXiv",
+    "venue": "CVPR",
     "venueYear": 2026,
     "tags": [
       "Implicit",
@@ -27796,7 +27796,7 @@
     ],
     "year": 2023,
     "month": 9,
-    "venue": "arXiv",
+    "venue": "ICCV",
     "venueYear": 2023,
     "tags": [
       "SDF",
@@ -29507,7 +29507,7 @@
     ],
     "year": 2023,
     "month": 3,
-    "venue": "arXiv",
+    "venue": "CVPR",
     "venueYear": 2023,
     "tags": [
       "PointCloud",
