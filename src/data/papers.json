@@ -2701,7 +2701,8 @@
     "arxiv": "https://arxiv.org/abs/2606.27223",
     "project": "https://github.com/GDAOSU/SatSplatDiff",
     "figure": "First generative refinement method for satellite Gaussian splatting that minimizes geometric degradation via shadow-guided refinement.",
-    "abstract": "SatSplatDiff enhances satellite 3D reconstruction by addressing geometric degradation in generative refinement. It introduces monocular depth supervision and shadow-guided refinement to improve visual fidelity and maintain geometric consistency. Evaluations show significant performance improvements over existing methods, with enhanced resolution and reduced hallucination."
+    "abstract": "SatSplatDiff enhances satellite 3D reconstruction by addressing geometric degradation in generative refinement. It introduces monocular depth supervision and shadow-guided refinement to improve visual fidelity and maintain geometric consistency. Evaluations show significant performance improvements over existing methods, with enhanced resolution and reduced hallucination.",
+    "figureUrl": "https://opengraph.githubassets.com/4c5e6d24294fbbfba19baccfbd9cd50fbdc8dbd52a72c6ede0aeca2d38df9ba1/GDAOSU/SatSplatDiff"
   },
   {
     "id": "procedural-plant-modeling",
