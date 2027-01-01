@@ -2702,7 +2702,8 @@
     "project": "https://github.com/GDAOSU/SatSplatDiff",
     "figure": "First generative refinement method for satellite Gaussian splatting that minimizes geometric degradation via shadow-guided refinement.",
     "abstract": "SatSplatDiff enhances satellite 3D reconstruction by addressing geometric degradation in generative refinement. It introduces monocular depth supervision and shadow-guided refinement to improve visual fidelity and maintain geometric consistency. Evaluations show significant performance improvements over existing methods, with enhanced resolution and reduced hallucination.",
-    "figureUrl": "https://opengraph.githubassets.com/4c5e6d24294fbbfba19baccfbd9cd50fbdc8dbd52a72c6ede0aeca2d38df9ba1/GDAOSU/SatSplatDiff"
+    "figureUrl": "https://opengraph.githubassets.com/4c5e6d24294fbbfba19baccfbd9cd50fbdc8dbd52a72c6ede0aeca2d38df9ba1/GDAOSU/SatSplatDiff",
+    "codeUrl": "https://github.com/GDAOSU/SatSplatDiff"
   },
   {
     "id": "procedural-plant-modeling",
@@ -4621,12 +4622,13 @@
       "Scene"
     ],
     "citations": 0,
-    "code": false,
+    "code": true,
     "arxiv": "https://arxiv.org/abs/2604.04874",
     "project": "https://free-range-gaussians.github.io",
     "figure": "First method to predict non-grid-aligned 3D Gaussians via flow matching from multi-view images.",
     "abstract": "Free-Range Gaussians introduces a method for reconstructing non-grid-aligned 3D Gaussians from a few images, enhancing generative capabilities in unobserved regions. It employs a hierarchical patching scheme and a timestep-weighted rendering loss to improve fidelity, outperforming traditional pixel and voxel-aligned methods in quality and efficiency.",
-    "figureUrl": "https://free-range-gaussians.github.io/assets/teaser_obj_1.png"
+    "figureUrl": "https://free-range-gaussians.github.io/assets/teaser_obj_1.png",
+    "codeUrl": "https://github.com/facebookresearch/Free-Range-Gaussians"
   },
   {
     "id": "3d-fixer",
